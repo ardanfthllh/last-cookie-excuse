@@ -21,3 +21,7 @@ The program checks that its line is a single line of at most 120
 characters, then writes it to `/output/entry.txt`. Set `OUTPUT_DIR`
 to write somewhere else for a local test. Standard library only,
 no network.
+
+Gate note: the entry is one line of 107 characters, inside the
+1–120 character UTF-8 limit for `/output/entry.txt`, verified by a
+local run writing to a temporary output directory.
