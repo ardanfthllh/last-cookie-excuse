@@ -1,4 +1,6 @@
-"""Last Cookie Excuse: a one-line comedy entry for make.fun.
+"""Guard: excuse is one non-blank line within 120 characters.
+
+Last Cookie Excuse: a one-line comedy entry for make.fun.
 
 The scene is built from three refusals and one act of reluctant
 heroism. Santa has passed, the reindeer have passed, and the milk
